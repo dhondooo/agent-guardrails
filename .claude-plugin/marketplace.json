@@ -1,0 +1,17 @@
+{
+  "name": "dhondooo-agent-guardrails",
+  "owner": {
+    "name": "Yasir Ali"
+  },
+  "metadata": {
+    "description": "Patterns for LLM agents that message real customers: rules enforced in code not prompts, one pipeline for production and evals, grounded numbers and names, sending rules, and a scenario-based eval suite with must-never gates and a cross-family judge.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "agent-guardrails",
+      "source": "./",
+      "description": "Patterns for LLM agents that message real customers: rules enforced in code not prompts, one pipeline for production and evals, grounded numbers and names, sending rules, and a scenario-based eval suite with must-never gates and a cross-family judge."
+    }
+  ]
+}

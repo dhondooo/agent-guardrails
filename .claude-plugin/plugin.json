@@ -1,0 +1,9 @@
+{
+  "name": "agent-guardrails",
+  "version": "1.0.0",
+  "description": "Patterns for LLM agents that message real customers: rules enforced in code not prompts, one pipeline for production and evals, grounded numbers and names, sending rules, and a scenario-based eval suite with must-never gates and a cross-family judge.",
+  "author": {
+    "name": "Yasir Ali"
+  },
+  "license": "MIT"
+}
